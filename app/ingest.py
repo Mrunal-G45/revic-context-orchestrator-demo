@@ -1,7 +1,7 @@
 import sqlite3, os
 import pandas as pd
 
-DB_PATH = "/tmp/context.db"
+DB_PATH = os.getenv("SQLITE_DB", "/tmp/context.db")
 
 def _conn():
     return sqlite3.connect(DB_PATH)
