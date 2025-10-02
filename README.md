@@ -59,11 +59,12 @@ pytest -q
 4. `GET /graph/metrics` → returns basic graph metrics (nodes, edges, components).
 
 ## 🧱 Architecture (Mermaid)
+
 ```mermaid
 flowchart LR
   A[CSV/API Sources] -->|ingest| B[Normalize + Deduplicate]
-  B -->|unify| C[(SQLite)]
-  C -->|build| D[Context Graph (networkx)]
+  B -->|unify| C[(SQLite DB)]
+  C -->|build| D[Context Graph]
   D -->|query| E[FastAPI Endpoints]
   C -->|events| F[Planner → Executor]
   F -->|actions| E
