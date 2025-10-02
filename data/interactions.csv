@@ -1,0 +1,5 @@
+email,channel,sentiment,occurred_at
+alice@example.com,email,positive,2025-09-22T10:00:00
+alice@example.com,chat,neutral,2025-09-24T14:30:00
+bob@example.com,email,negative,2025-09-21T09:00:00
+carol@example.com,call,positive,2025-09-23T16:45:00

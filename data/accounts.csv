@@ -1,0 +1,5 @@
+account_id,name,email,plan,mrr,updated_at
+A001,Acme Corp,Alice@example.com,Pro,1200,2025-09-15
+A001,Acme Corporation,alice@example.com,Pro,1200,2025-09-20
+A002,Globex,bob@example.com,Starter,200,2025-09-10
+A003,Initech,carol@example.com,Enterprise,5000,2025-09-18
