@@ -69,5 +69,4 @@ flowchart LR
   C -->|events| F[Planner → Executor]
   F -->|actions| E
 ```
-- **Tenant isolation** (demo): tables carry a `tenant_id`; all queries require a tenant parameter.
-- **Outcomes** (demo): `/orchestrate/run` returns counts like actions created per tenant.
+
