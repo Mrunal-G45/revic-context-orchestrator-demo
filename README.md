@@ -70,12 +70,3 @@ flowchart LR
 ```
 - **Tenant isolation** (demo): tables carry a `tenant_id`; all queries require a tenant parameter.
 - **Outcomes** (demo): `/orchestrate/run` returns counts like actions created per tenant.
-
-## 📈 What to highlight in your 2–3 min video
-- What problem this solves (reduce context switching; unify messy GTM data).
-- The orchestration pattern (planner → executor → tool/action).
-- Graph metrics & sample action output.
-- How this would scale (Postgres, Kafka, K8s, proper evals, SLOs).
-
-## ⚖️ Legal
-No proprietary code. Synthetic demo data only. Licensed MIT.
